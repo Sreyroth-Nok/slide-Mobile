@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal Mobile Application - Presentation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Kantumruy:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Theme & Language Controls -->
+    <div class="controls-top">
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+            <i class="fas fa-moon"></i>
+            <span class="lang-en">Dark</span>
+            <span class="lang-km">ងងឹត</span>
+        </button>
+        <button class="lang-toggle-btn" id="langToggle" title="Switch Language">
+            <i class="fas fa-globe"></i>
+            <span>EN/KM</span>
+        </button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Slide Container -->
+    <div class="slide-container" id="slideContainer">
+
+        <!-- Slide 0: Cover Page -->
+        <section class="slide active" id="slide-0">
+            <div class="slide-content cover-slide cover-slide-new">
+                <!-- Decorative diamond shapes -->
+                <div class="cover-deco-diamond deco-d1"></div>
+                <div class="cover-deco-diamond deco-d2"></div>
+
+                <!-- Header row: Logo + University + Faculty -->
+                <div class="cover-top-row">
+                    <img src="images/beltei-logo.png" alt="BELTEI Logo" class="cover-logo-img"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="cover-logo-fallback" style="display:none;">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="cover-univ-info">
+                        <div class="cover-univ-name">
+                            <span class="lang-en">BELTEI International University</span>
+                            <span class="lang-km">សាកលវិទ្យាល័យ បែលទី អន្តរជាតិ</span>
+                        </div>
+                        <div class="cover-faculty">
+                            <span class="lang-en">Faculty: Information Technology of Science</span>
+                            <span class="lang-km">មហាវិទ្យាល័យ: បច្ចេកវិទ្យាព័ត៌មាន</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="cover-divider"></div>
+
+                <!-- Fields table -->
+                <div class="cover-fields">
+                    <div class="cover-field-row">
+                        <span class="cover-field-label">
+                            <span class="lang-en">Topic :</span>
+                            <span class="lang-km">ប្រធានបទ :</span>
+                        </span>
+                        <span class="cover-field-value">
+                            <span class="lang-en">Job Portal Mobile Application</span>
+                            <span class="lang-km">កម្មវិធីទូរស័ព្ទស្វែងរកការងារ</span>
+                        </span>
+                    </div>
+                    <div class="cover-field-row">
+                        <span class="cover-field-label">
+                            <span class="lang-en">Major :</span>
+                            <span class="lang-km">ឯកទេស :</span>
+                        </span>
+                        <span class="cover-field-value">
+                            <span class="lang-en">SOFTWARE ENGINEERING</span>
+                            <span class="lang-km">វិស្វកម្មសូហ្វវែរ</span>
+                        </span>
+                    </div>
+                    <div class="cover-field-row">
+                        <span class="cover-field-label">
+                            <span class="lang-en">Subject :</span>
+                            <span class="lang-km">មុខវិជ្ជា :</span>
+                        </span>
+                        <span class="cover-field-value">
+                            <span class="lang-en">Mobile Development</span>
+                            <span class="lang-km">ការអភិវឌ្ឍទូរស័ព្ទ</span>
+                        </span>
+                    </div>
+                    <div class="cover-field-row">
+                        <span class="cover-field-label">
+                            <span class="lang-en">Lecturer :</span>
+                            <span class="lang-km">សាស្ត្រាចារ្យ :</span>
+                        </span>
+                        <span class="cover-field-value">Chivon Chhai</span>
+                    </div>
+                    <div class="cover-field-row">
+                        <span class="cover-field-label">
+                            <span class="lang-en">Year :</span>
+                            <span class="lang-km">ឆ្នាំ :</span>
+                        </span>
+                        <span class="cover-field-value">
+                            <span class="lang-en">YEAR 3 SEMESTER 2</span>
+                            <span class="lang-km">ឆ្នាំទី ៣ 學期ទី ២</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Footer: team members -->
+                <div class="cover-divider"></div>
+                <div class="cover-team-row">
+                    <span class="cover-team-label">
+                        <i class="fas fa-users"></i>
+                        <span class="lang-en">Presented by :</span>
+                        <span class="lang-km">បានបង្ហាញដោយ :</span>
+                    </span>
+                    <div class="cover-team-chips">
+                        <span class="cover-chip">Kimleng</span>
+                        <span class="cover-chip">Sreyroth</span>
+                        <span class="cover-chip">Sokun</span>
+                        <span class="cover-chip">Sreynich</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 1: Title -->
+        <section class="slide" id="slide-1">
+            <div class="slide-content title-slide">
+                <div class="title-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h1 class="main-title">
+                    <span class="lang-en">Job Portal Mobile Application</span>
+                    <span class="lang-km">កម្មវិធីទូរស័ព្ទស្វែងរកការងារ</span>
+                </h1>
+                <p class="subtitle">
+                    <span class="lang-en">Connecting Job Seekers and Employers in Cambodia</span>
+                    <span class="lang-km">តភ្ជាប់អ្នកស្វែងរកការងារ និងនិយោជកនៅកម្ពុជា</span>
+                </p>
+                <div class="tech-badge">
+                    <i class="fab fa-flutter"></i>
+                    <span class="lang-en">Flutter Mobile Development</span>
+                    <span class="lang-km">ការអភិវឌ្ឍកម្មវិធីទូរស័ព្ទ Flutter</span>
+                </div>
+                <div class="team-preview">
+                    <span class="lang-en">Presented by:</span>
+                    <span class="lang-km">បានបង្ហាញដោយ:</span>
+                    <div class="team-names">
+                        <span>Kimleng</span>
+                        <span>Sreyroth</span>
+                        <span>Sokun</span>
+                        <span>Sreynich</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Introduction -->
+        <section class="slide" id="slide-2">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-info-circle"></i>
+                    <span class="lang-en">Introduction</span>
+                    <span class="lang-km">សេចក្តីផ្តើម</span>
+                </h2>
+                <div class="content-grid">
+                    <div class="intro-card">
+                        <div class="card-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <h3>
+                            <span class="lang-en">Mobile Era</span>
+                            <span class="lang-km">យុគទូរស័ព្ទ</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Rapid development of information technology has made mobile
+                                applications an essential tool for accessing services anytime, anywhere.</span>
+                            <span class="lang-km">ការអភិវឌ្ឍន៍រហ័សនៃបច្ចេកវិទ្យាព័ត៌មាន
+                                បានធ្វើឱ្យកម្មវិធីទូរស័ព្ទក្លាយជាឧបករណ៍ចាំបាច់សម្រាប់ចូលដំណើរការសេវានៅពេលណាមួយ
+                                និងនៅទីណាមួយ។</span>
+                        </p>
+                    </div>
+                    <div class="intro-card">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <h3>
+                            <span class="lang-en">Cambodia Context</span>
+                            <span class="lang-km">បរិបទកម្ពុជា</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Smartphones are widely used by students, fresh graduates, and workers
+                                as the primary means of accessing the internet.</span>
+                            <span class="lang-km">ទូរស័ព្ទឆ្លាតវៃត្រូវបានប្រើប្រាស់យ៉ាងទូលំទូលាយដោយនិស្សិត ជំនាញថ្មី
+                                និងកម្មករជាមធ្យោបាយសំខាន់ក្នុងការចូលដំណើរការអ៊ីនធឺណិត។</span>
+                        </p>
+                    </div>
+                    <div class="intro-card">
+                        <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+                        <h3>
+                            <span class="lang-en">The Challenge</span>
+                            <span class="lang-km">បញ្ហាប្រឈម</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Finding suitable jobs and recruitment opportunities remains a
+                                challenge for both job seekers and employers.</span>
+                            <span class="lang-km">ការស្វែងរកការងារ
+                                និងឱកាសជ្រើសរើសបុគ្គលិកសមស្របនៅតែជាបញ្ហាប្រឈមសម្រាប់ទាំងអ្នកស្វែងរកការងារ
+                                និងនិយោជក។</span>
+                        </p>
+                    </div>
+                    <div class="intro-card highlight-card">
+                        <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>
+                            <span class="lang-en">Our Solution</span>
+                            <span class="lang-km">ដំណោះស្រាយរបស់យើង</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">A <strong>Job Portal Mobile Application</strong> using Flutter to
+                                connect job seekers and employers through a centralized digital platform.</span>
+                            <span class="lang-km"><strong>កម្មវិធីទូរស័ព្ទស្វែងរកការងារ</strong> ដោយប្រើ Flutter
+                                ដើម្បីតភ្ជាប់អ្នកស្វែងរកការងារ និងនិយោជកតាមរយៈវេទិកាឌីជីថលកណ្តាល។</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="key-features">
+                    <h4>
+                        <span class="lang-en">Key Features:</span>
+                        <span class="lang-km">លក្ខណៈពិសេសសំខាន់ៗ:</span>
+                    </h4>
+                    <div class="feature-tags">
+                        <span class="tag"><i class="fas fa-search"></i> <span class="lang-en">Browse Jobs</span><span
+                                class="lang-km">រកមើលការងារ</span></span>
+                        <span class="tag"><i class="fas fa-paper-plane"></i> <span class="lang-en">Apply for
+                                Jobs</span><span class="lang-km">ដាក់ពាក្យការងារ</span></span>
+                        <span class="tag"><i class="fas fa-building"></i> <span class="lang-en">Post
+                                Vacancies</span><span class="lang-km">ប្រកាសការងារ</span></span>
+                        <span class="tag"><i class="fas fa-tasks"></i> <span class="lang-en">Manage
+                                Applications</span><span class="lang-km">គ្រប់គ្រងពាក្យ</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Problem Statement -->
+        <section class="slide" id="slide-3">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span class="lang-en">Problem Statement</span>
+                    <span class="lang-km">សេចក្តីថ្លែងបញ្ហា</span>
+                </h2>
+                <p class="context-label">
+                    <span class="lang-en">Cambodia Context</span>
+                    <span class="lang-km">បរិបទកម្ពុជា</span>
+                </p>
+                <div class="problem-container">
+                    <div class="problem-box">
+                        <h3><i class="fas fa-share-alt"></i> <span class="lang-en">Informal Job Market</span><span
+                                class="lang-km">ទីផ្សារការងារមិនផ្លូវការ</span></h3>
+                        <ul>
+                            <li><span class="lang-en">Job searching and recruitment processes are still largely
+                                    informal</span><span class="lang-km">ដំណើរការស្វែងរកការងារ
+                                    និងជ្រើសរើសបុគ្គលិកនៅតែមិនផ្លូវការជាច្រើន</span></li>
+                            <li><span class="lang-en">Job vacancies posted on social media (Facebook groups)</span><span
+                                    class="lang-km">ការងារទំនេរត្រូវបានប្រកាសលើបណ្តាញសង្គម (ក្រុម Facebook)</span></li>
+                            <li><span class="lang-en">Information is scattered, unstructured, and difficult to
+                                    track</span><span class="lang-km">ព័ត៌មានមានការរាយប៉ាយ គ្មានរចនាសម្ព័ន្ធ
+                                    និងពិបាកតាមដាន</span></li>
+                        </ul>
+                    </div>
+                    <div class="problem-box">
+                        <h3><i class="fas fa-user-times"></i> <span class="lang-en">Job Seeker Challenges</span><span
+                                class="lang-km">បញ្ហាអ្នកស្វែងរកការងារ</span></h3>
+                        <ul>
+                            <li><span class="lang-en">Unclear job descriptions</span><span
+                                    class="lang-km">ការពិពណ៌នាការងារមិនច្បាស់</span></li>
+                            <li><span class="lang-en">Outdated posts</span><span class="lang-km">ការប្រកាសហួសសម័យ</span>
+                            </li>
+                            <li><span class="lang-en">Lack of application status updates</span><span
+                                    class="lang-km">គ្មានការធ្វើបច្ចុប្បន្នភាពស្ថានភាពពាក្យ</span></li>
+                            <li><span class="lang-en">Difficulty finding relevant opportunities</span><span
+                                    class="lang-km">ពិបាករកឱកាសសមស្រប</span></li>
+                        </ul>
+                    </div>
+                    <div class="problem-box">
+                        <h3><i class="fas fa-building"></i> <span class="lang-en">Employer Challenges</span><span
+                                class="lang-km">បញ្ហានិយោជក</span></h3>
+                        <ul>
+                            <li><span class="lang-en">SMEs struggle to manage job postings efficiently</span><span
+                                    class="lang-km">សហគ្រាសខ្នាតតូច និងមធ្យមពិបាកគ្រប់គ្រងការប្រកាសការងារ</span></li>
+                            <li><span class="lang-en">No centralized system for application management</span><span
+                                    class="lang-km">គ្មានប្រព័ន្ធកណ្តាលសម្រាប់គ្រប់គ្រងពាក្យ</span></li>
+                            <li><span class="lang-en">Difficult to reach qualified candidates</span><span
+                                    class="lang-km">ពិបាយការទៅដល់បេក្ខជនមានសមត្ថភាព</span></li>
+                        </ul>
+                    </div>
+                    <div class="problem-box highlight-problem">
+                        <h3><i class="fas fa-times-circle"></i> <span class="lang-en">No Centralized
+                                Platform</span><span class="lang-km">គ្មានវេទិកាកណ្តាល</span></h3>
+                        <p>
+                            <span class="lang-en">No widely used centralized mobile job portal specifically designed for
+                                Cambodian job seekers and local businesses.</span>
+                            <span
+                                class="lang-km">គ្មានវេទិកាទូរស័ព្ទស្វែងរកការងារកណ្តាលដែលបានប្រើប្រាស់យ៉ាងទូលំទូលាយសម្រាប់អ្នកស្វែងរកការងារកម្ពុជា
+                                និងអាជីវកម្មក្នុងស្រុក។</span>
+                        </p>
+                        <div class="result-issues">
+                            <span class="lang-en">Inefficiency</span><span class="lang-km">គ្មានប្រសិទ្ធភាព</span>
+                            <span class="lang-en">Lack of Transparency</span><span
+                                class="lang-km">គ្មានភាពថ្លាថ្លែង</span>
+                            <span class="lang-en">Poor Matching</span><span class="lang-km">ការផ្គូផ្គងខ្សោយ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Objectives -->
+        <section class="slide" id="slide-4">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-bullseye"></i>
+                    <span class="lang-en">Objectives</span>
+                    <span class="lang-km">គោលដៅ</span>
+                </h2>
+                <div class="objectives-list">
+                    <div class="objective-item">
+                        <div class="obj-number">1</div>
+                        <div class="obj-content">
+                            <h3>
+                                <span class="lang-en">Design & Develop Mobile Application</span>
+                                <span class="lang-km">រចនា និងអភិវឌ្ឍកម្មវិធីទូរស័ព្ទ</span>
+                            </h3>
+                            <p>
+                                <span class="lang-en">To design and develop a mobile-based job portal application using
+                                    Flutter.</span>
+                                <span class="lang-km">ដើម្បីរចនា និងអភិវឌ្ឍកម្មវិធីស្វែងរកការងារលើទូរស័ព្ទដោយប្រើ
+                                    Flutter។</span>
+                            </p>
+                        </div>
+                        <i class="fas fa-mobile-alt obj-icon"></i>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">2</div>
+                        <div class="obj-content">
+                            <h3>
+                                <span class="lang-en">Centralized Platform for Job Seekers</span>
+                                <span class="lang-km">វេទិកាកណ្តាលសម្រាប់អ្នកស្វែងរកការងារ</span>
+                            </h3>
+                            <p>
+                                <span class="lang-en">To provide a centralized platform for job seekers to search and
+                                    apply for jobs easily.</span>
+                                <span class="lang-km">ដើម្បីផ្តល់វេទិកាកណ្តាលសម្រាប់អ្នកស្វែងរកការងារស្វែងរក
+                                    និងដាក់ពាក្យការងារដោយងាយស្រួល។</span>
+                            </p>
+                        </div>
+                        <i class="fas fa-search obj-icon"></i>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">3</div>
+                        <div class="obj-content">
+                            <h3>
+                                <span class="lang-en">Employer Job Management</span>
+                                <span class="lang-km">ការគ្រប់គ្រងការងាររបស់និយោជក</span>
+                            </h3>
+                            <p>
+                                <span class="lang-en">To allow employers to post job vacancies and view applicant
+                                    information efficiently.</span>
+                                <span class="lang-km">ដើម្បីអនុញ្ញាតឱ្យនិយោជកប្រកាសការងារទំនេរ
+                                    និងមើលព័ត៌មានអ្នកដាក់ពាក្យដោយប្រសិទ្ធភាព។</span>
+                            </p>
+                        </div>
+                        <i class="fas fa-building obj-icon"></i>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">4</div>
+                        <div class="obj-content">
+                            <h3>
+                                <span class="lang-en">Role-Based Access</span>
+                                <span class="lang-km">ការចូលដំណើរការតាមតួនាទី</span>
+                            </h3>
+                            <p>
+                                <span class="lang-en">To implement role-based access for job seekers and
+                                    employers.</span>
+                                <span class="lang-km">ដើម្បីអនុវត្តការចូលដំណើរការតាមតួនាទីសម្រាប់អ្នកស្វែងរកការងារ
+                                    និងនិយោជក។</span>
+                            </p>
+                        </div>
+                        <i class="fas fa-user-shield obj-icon"></i>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">5</div>
+                        <div class="obj-content">
+                            <h3>
+                                <span class="lang-en">Demonstrate Software Engineering</span>
+                                <span class="lang-km">បង្ហាញវិស្វកម្មសូហ្វវែរ</span>
+                            </h3>
+                            <p>
+                                <span class="lang-en">To demonstrate practical application of software engineering
+                                    concepts such as mobile development, database design, and client-server
+                                    communication.</span>
+                                <span class="lang-km">ដើម្បីបង្ហាញការអនុវត្តជាក់ស្តែងនៃគំនិតវិស្វកម្មសូហ្វវែរដូចជា
+                                    ការអភិវឌ្ឍទូរស័ព្ទ ការរចនាទិន្នន័យ និងការទំនាក់ទំនងក្លាយ៉ង់-សេរវើ។</span>
+                            </p>
+                        </div>
+                        <i class="fas fa-cogs obj-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Scope -->
+        <section class="slide" id="slide-5">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-expand-arrows-alt"></i>
+                    <span class="lang-en">Scope</span>
+                    <span class="lang-km">វិសាលភាព</span>
+                </h2>
+                <div class="scope-container">
+                    <div class="scope-column">
+                        <div class="scope-header job-seeker">
+                            <i class="fas fa-user"></i>
+                            <h3>
+                                <span class="lang-en">Job Seeker</span>
+                                <span class="lang-km">អ្នកស្វែងរកការងារ</span>
+                            </h3>
+                        </div>
+                        <ul class="scope-list">
+                            <li><i class="fas fa-user-plus"></i> <span class="lang-en">User registration and
+                                    login</span><span class="lang-km">ការចុះឈ្មោះ និងចូល</span></li>
+                            <li><i class="fas fa-list"></i> <span class="lang-en">View job listings</span><span
+                                    class="lang-km">មើលបញ្ជីការងារ</span></li>
+                            <li><i class="fas fa-eye"></i> <span class="lang-en">View job details</span><span
+                                    class="lang-km">មើលលម្អិតការងារ</span></li>
+                            <li><i class="fas fa-paper-plane"></i> <span class="lang-en">Apply for jobs</span><span
+                                    class="lang-km">ដាក់ពាក្យការងារ</span></li>
+                            <li><i class="fas fa-clipboard-check"></i> <span class="lang-en">View application
+                                    status</span><span class="lang-km">មើលស្ថានភាពពាក្យ</span></li>
+                        </ul>
+                    </div>
+                    <div class="scope-column">
+                        <div class="scope-header employer">
+                            <i class="fas fa-building"></i>
+                            <h3>
+                                <span class="lang-en">Employer</span>
+                                <span class="lang-km">និយោជក</span>
+                            </h3>
+                        </div>
+                        <ul class="scope-list">
+                            <li><i class="fas fa-user-plus"></i> <span class="lang-en">User registration and
+                                    login</span><span class="lang-km">ការចុះឈ្មោះ និងចូល</span></li>
+                            <li><i class="fas fa-plus-circle"></i> <span class="lang-en">Post job vacancies</span><span
+                                    class="lang-km">ប្រកាសការងារទំនេរ</span></li>
+                            <li><i class="fas fa-users"></i> <span class="lang-en">View list of applicants</span><span
+                                    class="lang-km">មើលបញ្ជីអ្នកដាក់ពាក្យ</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="system-scope">
+                    <h3><i class="fas fa-server"></i> <span class="lang-en">System Scope</span><span
+                            class="lang-km">វិសាលភាពប្រព័ន្ធ</span></h3>
+                    <div class="system-items">
+                        <div class="system-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span class="lang-en">Mobile application developed using Flutter</span>
+                            <span class="lang-km">កម្មវិធីទូរស័ព្ទបានអភិវឌ្ឍដោយប្រើ Flutter</span>
+                        </div>
+                        <div class="system-item">
+                            <i class="fas fa-code"></i>
+                            <span class="lang-en">Backend system using RESTful APIs</span>
+                            <span class="lang-km">ប្រព័ន្ធខាងក្រោយដោយប្រើ RESTful APIs</span>
+                        </div>
+                        <div class="system-item">
+                            <i class="fas fa-database"></i>
+                            <span class="lang-en">Database to store users, jobs, and applications</span>
+                            <span class="lang-km">មូលដ្ឋានទិន្នន័យសម្រាប់រក្សាទុកអ្នកប្រើប្រាស់ ការងារ និងពាក្យ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="exclusions">
+                    <h4><i class="fas fa-times-circle"></i> <span class="lang-en">Not Included:</span><span
+                            class="lang-km">មិនរួមបញ្ចូល:</span></h4>
+                    <span class="lang-en">Real-time chat</span><span class="lang-km">ជជែកកម្មវិធីពេលវេលាជាក់ស្តែង</span>
+                    <span class="lang-en">Payment systems</span><span class="lang-km">ប្រព័ន្ធទូទាត់</span>
+                    <span class="lang-en">AI-based job matching</span><span class="lang-km">ការផ្គូផ្គងការងារដោយ
+                        AI</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: System Overview -->
+        <section class="slide" id="slide-6">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-sitemap"></i>
+                    <span class="lang-en">System Overview</span>
+                    <span class="lang-km">ទិដ្ឋភាពប្រព័ន្ធ</span>
+                </h2>
+                <div class="architecture-diagram">
+                    <div class="arch-layer client-layer">
+                        <h4><span class="lang-en">Client Layer</span><span class="lang-km">ស្រទាប់ក្លាយ៉ង់</span></h4>
+                        <div class="arch-boxes">
+                            <div class="arch-box flutter-box">
+                                <i class="fab fa-flutter"></i>
+                                <span class="lang-en">Flutter Mobile App</span>
+                                <span class="lang-km">កម្មវិធីទូរស័ព្ទ Flutter</span>
+                                <small class="lang-en">Frontend UI</small>
+                                <small class="lang-km">ចំណុចប្រទាក់ក្នុង</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span class="lang-en">RESTful APIs (HTTP)</span>
+                        <span class="lang-km">RESTful APIs (HTTP)</span>
+                    </div>
+                    <div class="arch-layer server-layer">
+                        <h4><span class="lang-en">Server Layer</span><span class="lang-km">ស្រទាប់សេរវើ</span></h4>
+                        <div class="arch-boxes">
+                            <div class="arch-box">
+                                <i class="fas fa-shield-alt"></i>
+                                <span class="lang-en">Authentication</span>
+                                <span class="lang-km">ការផ្ទៀងផ្ទាត់</span>
+                            </div>
+                            <div class="arch-box">
+                                <i class="fas fa-cogs"></i>
+                                <span class="lang-en">Business Logic</span>
+                                <span class="lang-km">តក្កវិជ្ជាអាជីវកម្ម</span>
+                            </div>
+                            <div class="arch-box">
+                                <i class="fas fa-plug"></i>
+                                <span class="lang-en">API Endpoints</span>
+                                <span class="lang-km">ចំណុចបញ្ចប់ API</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                        <span class="lang-en">Query/Store</span>
+                        <span class="lang-km">សំណួរ/រក្សាទុក</span>
+                    </div>
+                    <div class="arch-layer database-layer">
+                        <h4><span class="lang-en">Data Layer</span><span class="lang-km">ស្រទាប់ទិន្នន័យ</span></h4>
+                        <div class="arch-boxes">
+                            <div class="arch-box db-box">
+                                <i class="fas fa-database"></i>
+                                <span class="lang-en">Relational Database</span>
+                                <span class="lang-km">មូលដ្ឋានទិន្នន័យទំនាក់ទំនង</span>
+                                <small class="lang-en">Users | Jobs | Applications</small>
+                                <small class="lang-km">អ្នកប្រើប្រាស់ | ការងារ | ពាក្យ</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="user-roles-flow">
+                    <h4><span class="lang-en">User Role Flow</span><span
+                            class="lang-km">លំហូរតួនាទីអ្នកប្រើប្រាស់</span></h4>
+                    <div class="role-flow">
+                        <div class="role-node">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span class="lang-en">Login</span>
+                            <span class="lang-km">ចូល</span>
+                        </div>
+                        <i class="fas fa-arrow-right"></i>
+                        <div class="role-node auth">
+                            <i class="fas fa-user-check"></i>
+                            <span class="lang-en">Authenticate</span>
+                            <span class="lang-km">ផ្ទៀងផ្ទាត់</span>
+                        </div>
+                        <i class="fas fa-arrow-right"></i>
+                        <div class="role-branch">
+                            <div class="role-node seeker">
+                                <i class="fas fa-user"></i>
+                                <span class="lang-en">Job Seeker</span>
+                                <span class="lang-km">អ្នកស្វែងរកការងារ</span>
+                            </div>
+                            <div class="role-node employer">
+                                <i class="fas fa-building"></i>
+                                <span class="lang-en">Employer</span>
+                                <span class="lang-km">និយោជក</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Advantages & Limitations -->
+        <section class="slide" id="slide-7">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-balance-scale"></i>
+                    <span class="lang-en">Advantages & Limitations</span>
+                    <span class="lang-km">គុណសម្បត្តិ និងការកំណត់</span>
+                </h2>
+                <div class="comparison-container">
+                    <div class="comparison-col advantages">
+                        <div class="col-header">
+                            <i class="fas fa-check-circle"></i>
+                            <h3><span class="lang-en">Advantages</span><span class="lang-km">គុណសម្បត្តិ</span></h3>
+                        </div>
+                        <ul>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span class="lang-en">Provides a real-world solution relevant to the Cambodian job
+                                    market</span>
+                                <span class="lang-km">ផ្តល់ដំណោះស្រាយពិតប្រាកដដែលទាក់ទងនឹងទីផ្សារការងារកម្ពុជា</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span class="lang-en">Mobile-based system suitable for widespread smartphone
+                                    usage</span>
+                                <span
+                                    class="lang-km">ប្រព័ន្ធលើទូរស័ព្ទសមស្របសម្រាប់ការប្រើប្រាស់ទូរស័ព្ទយ៉ាងទូលំទូលាយ</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span class="lang-en">Simplifies job searching and recruitment processes</span>
+                                <span class="lang-km">សម្រួលដំណើរការស្វែងរកការងារ និងជ្រើសរើសបុគ្គលិក</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span class="lang-en">Supports small and medium enterprises with low-cost
+                                    recruitment</span>
+                                <span class="lang-km">គាំទ្រសហគ្រាសខ្នាតតូច និងមធ្យមដោយការជ្រើសរើសថោក</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span class="lang-en">Demonstrates multiple software engineering concepts in one
+                                    project</span>
+                                <span class="lang-km">បង្ហាញគំនិតវិស្វកម្មសូហ្វវែរច្រើនក្នុងគម្រោងមួយ</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="comparison-col limitations">
+                        <div class="col-header">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <h3><span class="lang-en">Limitations</span><span class="lang-km">ការកំណត់</span></h3>
+                        </div>
+                        <ul>
+                            <li>
+                                <i class="fas fa-times"></i>
+                                <span class="lang-en">Requires stable internet connection to access the system</span>
+                                <span
+                                    class="lang-km">ទាមទារការតភ្ជាប់អ៊ីនធឺណិតស្ថិតស្ថេរដើម្បីចូលដំណើរការប្រព័ន្ធ</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-times"></i>
+                                <span class="lang-en">Does not include job verification or admin approval in the current
+                                    version</span>
+                                <span class="lang-km">មិនរួមបញ្ចូលការផ្ទៀងផ្ទាត់ការងារ
+                                    ឬការអនុម័តរបស់អ្នកគ្រប់គ្រងក្នុងកំណែបច្ចុប្បន្ន</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-times"></i>
+                                <span class="lang-en">Limited to basic job portal functionalities</span>
+                                <span class="lang-km">កំណត់តែមុខងារវេទិកាការងារជាមូលដ្ឋាន</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-times"></i>
+                                <span class="lang-en">No real-time communication between job seekers and
+                                    employers</span>
+                                <span class="lang-km">គ្មានការទំនាក់ទំនងពេលវេលាជាក់ស្តែងរវាងអ្នកស្វែងរកការងារ
+                                    និងនិយោជក</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Future Enhancement -->
+        <section class="slide" id="slide-8">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-rocket"></i>
+                    <span class="lang-en">Future Enhancement</span>
+                    <span class="lang-km">ការកែលម្អនាពេលអនាគត</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="lang-en">Planned improvements to increase usability, security, and effectiveness</span>
+                    <span class="lang-km">ការកែលម្អដែលបានគ្រោងទុកដើម្បីបង្កើនភាពងាយស្រួល សុវត្ថិភាព
+                        និងប្រសិទ្ធភាព</span>
+                </p>
+                <div class="enhancement-grid">
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-user-shield"></i></div>
+                        <h4><span class="lang-en">Admin Panel</span><span class="lang-km">បន្ទប់អ្នកគ្រប់គ្រង</span>
+                        </h4>
+                        <p><span class="lang-en">For job and user verification</span><span
+                                class="lang-km">សម្រាប់ការផ្ទៀងផ្ទាត់ការងារ និងអ្នកប្រើប្រាស់</span></p>
+                    </div>
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-language"></i></div>
+                        <h4><span class="lang-en">Khmer Language</span><span class="lang-km">ភាសាខ្មែរ</span></h4>
+                        <p><span class="lang-en">Support for better accessibility</span><span
+                                class="lang-km">គាំទ្រសម្រាប់ភាពងាយស្រួលកាន់តែប្រសើរ</span></p>
+                    </div>
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-file-upload"></i></div>
+                        <h4><span class="lang-en">Resume Upload</span><span class="lang-km">បង្ហោះប្រវត្តិរូប</span>
+                        </h4>
+                        <p><span class="lang-en">Easy resume management</span><span
+                                class="lang-km">ការគ្រប់គ្រងប្រវត្តិរូបដោយងាយស្រួល</span></p>
+                    </div>
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-comments"></i></div>
+                        <h4><span class="lang-en">Real-time Chat</span><span class="lang-km">ជជែកពេលវេលាជាក់ស្តែង</span>
+                        </h4>
+                        <p><span class="lang-en">Between job seekers and employers</span><span
+                                class="lang-km">រវាងអ្នកស្វែងរកការងារ និងនិយោជក</span></p>
+                    </div>
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-magic"></i></div>
+                        <h4><span class="lang-en">Job Recommendations</span><span class="lang-km">ការណែនាំការងារ</span>
+                        </h4>
+                        <p><span class="lang-en">Based on user profile</span><span
+                                class="lang-km">ផ្អែកលើប្រវត្តិរូបអ្នកប្រើប្រាស់</span></p>
+                    </div>
+                    <div class="enhancement-item">
+                        <div class="enh-icon"><i class="fas fa-bell"></i></div>
+                        <h4><span class="lang-en">Push Notifications</span><span class="lang-km">ការជូនដំណឹង</span></h4>
+                        <p><span class="lang-en">For application updates</span><span
+                                class="lang-km">សម្រាប់ការធ្វើបច្ចុប្បន្នភាពពាក្យ</span></p>
+                    </div>
+                </div>
+                <div class="roadmap">
+                    <h4><span class="lang-en">Development Roadmap</span><span class="lang-km">ផែនទីអភិវឌ្ឍន៍</span></h4>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="lang-en">Phase 1: Core Features</span>
+                            <span class="lang-km">ដំណាក់កាលទី ១: មុខងារសំខាន់</span>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="lang-en">Phase 2: Admin & Language</span>
+                            <span class="lang-km">ដំណាក់កាលទី ២: អ្នកគ្រប់គ្រង និងភាសា</span>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="lang-en">Phase 3: Advanced Features</span>
+                            <span class="lang-km">ដំណាក់កាលទី ៣: មុខងារកម្រិតខ្ពស់</span>
+                        </div>
+                        <div class="timeline-item future">
+                            <div class="timeline-dot"></div>
+                            <span class="lang-en">Phase 4: AI Integration</span>
+                            <span class="lang-km">ដំណាក់កាលទី ៤: ការរួមបញ្ចូល AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: UI Flow - Job Seeker Overview -->
+        <section class="slide" id="slide-9">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-user"></i>
+                    <span class="lang-en">UI Flow - Job Seeker</span>
+                    <span class="lang-km">លំហូរ UI - អ្នកស្វែងរកការងារ</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="lang-en">Complete User Journey</span>
+                    <span class="lang-km">ដំណើរអ្នកប្រើប្រាស់ពេញលេញ</span>
+                </p>
+                <div class="flow-diagram">
+                    <div class="flow-start">
+                        <div class="flow-node start">
+                            <i class="fas fa-play"></i>
+                            <span class="lang-en">Start</span>
+                            <span class="lang-km">ចាប់ផ្តើម</span>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-node auth-node">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span class="lang-en">Login / Sign Up</span>
+                        <span class="lang-km">ចូល / ចុះឈ្មោះ</span>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-main">
+                        <div class="flow-node main-node">
+                            <i class="fas fa-home"></i>
+                            <span class="lang-en">Home Page</span>
+                            <span class="lang-km">ទំព័រដើម</span>
+                        </div>
+                        <div class="flow-branches">
+                            <div class="branch-line"></div>
+                            <div class="flow-branch-items">
+                                <div class="flow-node branch-node">
+                                    <i class="fas fa-envelope"></i>
+                                    <span class="lang-en">Message</span>
+                                    <span class="lang-km">សារ</span>
+                                </div>
+                                <div class="flow-node branch-node">
+                                    <i class="fas fa-user-circle"></i>
+                                    <span class="lang-en">User Profile</span>
+                                    <span class="lang-km">ប្រវត្តិរូប</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flow-details">
+                    <div class="flow-detail-card">
+                        <h4><i class="fas fa-envelope"></i> <span class="lang-en">Message</span><span
+                                class="lang-km">សារ</span></h4>
+                        <ul>
+                            <li class="lang-en">Messages</li>
+                            <li class="lang-km">សារ</li>
+                            <li class="lang-en">Notifications</li>
+                            <li class="lang-km">ការជូនដំណឹង</li>
+                        </ul>
+                    </div>
+                    <div class="flow-detail-card">
+                        <h4><i class="fas fa-user-circle"></i> <span class="lang-en">User Profile</span><span
+                                class="lang-km">ប្រវត្តិរូប</span></h4>
+                        <ul>
+                            <li class="lang-en">Profile Picture</li>
+                            <li class="lang-km">រូបថតប្រវត្តិរូប</li>
+                            <li class="lang-en">User Info (Name, ID)</li>
+                            <li class="lang-km">ព័ត៌មានអ្នកប្រើប្រាស់ (ឈ្មោះ, ID)</li>
+                            <li class="lang-en">Summary Card</li>
+                            <li class="lang-km">កាតសេចក្តីសង្ខេប</li>
+                            <li class="lang-en">Saved Jobs</li>
+                            <li class="lang-km">ការងារដែលបានរក្សាទុក</li>
+                            <li class="lang-en">Resume Management</li>
+                            <li class="lang-km">ការគ្រប់គ្រងប្រវត្តិរូប</li>
+                            <li class="lang-en">Settings</li>
+                            <li class="lang-km">ការកំណត់</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: UI Flow - Job Seeker Home -->
+        <section class="slide" id="slide-10">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-home"></i>
+                    <span class="lang-en">Job Seeker - Home Page</span>
+                    <span class="lang-km">អ្នកស្វែងរកការងារ - ទំព័រដើម</span>
+                </h2>
+                <div class="ui-mockup-container">
+                    <div class="phone-mockup">
+                        <div class="phone-header">
+                            <span class="lang-en">Job Portal</span>
+                            <span class="lang-km">វេទិកាការងារ</span>
+                            <div class="header-icons">
+                                <i class="fas fa-bell"></i>
+                            </div>
+                        </div>
+                        <div class="phone-content">
+                            <div class="ui-section slider-section">
+                                <div class="slider-placeholder">
+                                    <i class="fas fa-images"></i>
+                                    <span class="lang-en">Slide Banner</span>
+                                    <span class="lang-km">ប្រកាសស្លាយ</span>
+                                </div>
+                                <div class="lang-toggle">
+                                    <span>EN</span>|<span>KM</span>
+                                </div>
+                            </div>
+                            <div class="ui-section search-section">
+                                <div class="search-bar">
+                                    <i class="fas fa-search"></i>
+                                    <span class="lang-en">Search jobs...</span>
+                                    <span class="lang-km">ស្វែងរកការងារ...</span>
+                                </div>
+                                <div class="filter-chips">
+                                    <span class="chip"><i class="fas fa-map-marker-alt"></i> <span
+                                            class="lang-en">Location</span><span class="lang-km">ទីតាំង</span></span>
+                                    <span class="chip"><i class="fas fa-dollar-sign"></i> <span
+                                            class="lang-en">Salary</span><span class="lang-km">ប្រាក់ខែ</span></span>
+                                </div>
+                            </div>
+                            <div class="ui-section categories-section">
+                                <h4><span class="lang-en">Categories</span><span class="lang-km">ប្រភេទ</span></h4>
+                                <div class="category-icons">
+                                    <div class="cat-icon"><i class="fas fa-laptop-code"></i><span>IT</span></div>
+                                    <div class="cat-icon"><i class="fas fa-chart-line"></i><span
+                                            class="lang-en">Finance</span><span class="lang-km">ហិរញ្ញវត្ថុ</span></div>
+                                    <div class="cat-icon"><i class="fas fa-bullhorn"></i><span
+                                            class="lang-en">Marketing</span><span class="lang-km">ទីផ្សារ</span></div>
+                                    <div class="cat-icon"><i class="fas fa-ellipsis-h"></i><span
+                                            class="lang-en">More</span><span class="lang-km">ទៀត</span></div>
+                                </div>
+                            </div>
+                            <div class="ui-section status-section">
+                                <h4><span class="lang-en">Status</span><span class="lang-km">ស្ថានភាព</span></h4>
+                                <div class="status-tabs">
+                                    <span class="active"><span class="lang-en">All</span><span
+                                            class="lang-km">ទាំងអស់</span></span>
+                                    <span><span class="lang-en">Applied</span><span
+                                            class="lang-km">បានដាក់ពាក្យ</span></span>
+                                    <span><span class="lang-en">Saved</span><span
+                                            class="lang-km">បានរក្សាទុក</span></span>
+                                </div>
+                            </div>
+                            <div class="ui-section jobs-section">
+                                <h4><span class="lang-en">Latest Jobs</span><span class="lang-km">ការងារថ្មីៗ</span>
+                                </h4>
+                                <div class="job-card-mini">
+                                    <div class="job-icon"><i class="fas fa-building"></i></div>
+                                    <div class="job-info">
+                                        <span class="job-title">Flutter Developer</span>
+                                        <span class="job-company">ABC Company</span>
+                                    </div>
+                                </div>
+                                <div class="job-card-mini">
+                                    <div class="job-icon"><i class="fas fa-building"></i></div>
+                                    <div class="job-info">
+                                        <span class="job-title">UI/UX Designer</span>
+                                        <span class="job-company">XYZ Tech</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phone-nav">
+                            <div class="nav-item active"><i class="fas fa-home"></i><span
+                                    class="lang-en">Home</span><span class="lang-km">ដើម</span></div>
+                            <div class="nav-item"><i class="fas fa-envelope"></i><span
+                                    class="lang-en">Message</span><span class="lang-km">សារ</span></div>
+                            <div class="nav-item"><i class="fas fa-user"></i><span class="lang-en">User</span><span
+                                    class="lang-km">អ្នកប្រើ</span></div>
+                        </div>
+                    </div>
+                    <div class="ui-description">
+                        <h3><span class="lang-en">Home Page Features</span><span
+                                class="lang-km">លក្ខណៈពិសេសទំព័រដើម</span></h3>
+                        <ul>
+                            <li><strong><span class="lang-en">Slide Banner:</span><span
+                                        class="lang-km">ប្រកាសស្លាយ:</span></strong> <span class="lang-en">Promotional
+                                    content with language toggle</span><span
+                                    class="lang-km">មាតិកាប្រូម៉ូជាមួយការប្តូរភាសា</span></li>
+                            <li><strong><span class="lang-en">Search:</span><span
+                                        class="lang-km">ស្វែងរក:</span></strong> <span class="lang-en">Filter by
+                                    location and salary</span><span class="lang-km">តម្រងតាមទីតាំង និងប្រាក់ខែ</span>
+                            </li>
+                            <li><strong><span class="lang-en">Categories:</span><span
+                                        class="lang-km">ប្រភេទ:</span></strong> <span class="lang-en">Browse jobs by
+                                    category</span><span class="lang-km">រកមើលការងារតាមប្រភេទ</span></li>
+                            <li><strong><span class="lang-en">Status:</span><span
+                                        class="lang-km">ស្ថានភាព:</span></strong> <span class="lang-en">Track
+                                    application status</span><span class="lang-km">តាមដានស្ថានភាពពាក្យ</span></li>
+                            <li><strong><span class="lang-en">Latest Jobs:</span><span
+                                        class="lang-km">ការងារថ្មីៗ:</span></strong> <span class="lang-en">Recent job
+                                    listings</span><span class="lang-km">បញ្ជីការងារថ្មីៗ</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: UI Flow - Job Seeker Message & User -->
+        <section class="slide" id="slide-11">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-envelope"></i>
+                    <span class="lang-en">Job Seeker - Message & User</span>
+                    <span class="lang-km">អ្នកស្វែងរកការងារ - សារ និងអ្នកប្រើប្រាស់</span>
+                </h2>
+                <div class="dual-mockup">
+                    <div class="mockup-section">
+                        <h3><span class="lang-en">Message Page</span><span class="lang-km">ទំព័រសារ</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Messages</span>
+                                <span class="lang-km">សារ</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="tab-switch">
+                                    <span class="active"><span class="lang-en">Messages</span><span
+                                            class="lang-km">សារ</span></span>
+                                    <span><span class="lang-en">Notifications</span><span
+                                            class="lang-km">ការជូនដំណឹង</span></span>
+                                </div>
+                                <div class="message-list">
+                                    <div class="message-item">
+                                        <div class="msg-avatar"><i class="fas fa-building"></i></div>
+                                        <div class="msg-content">
+                                            <span class="msg-name">ABC Company</span>
+                                            <span class="msg-preview"><span class="lang-en">Your application has
+                                                    been...</span><span
+                                                    class="lang-km">ពាក្យរបស់អ្នកត្រូវបាន...</span></span>
+                                        </div>
+                                    </div>
+                                    <div class="message-item">
+                                        <div class="msg-avatar"><i class="fas fa-building"></i></div>
+                                        <div class="msg-content">
+                                            <span class="msg-name">XYZ Tech</span>
+                                            <span class="msg-preview"><span class="lang-en">Thank you for
+                                                    applying...</span><span
+                                                    class="lang-km">អរគុណសម្រាប់ការដាក់ពាក្យ...</span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mockup-section">
+                        <h3><span class="lang-en">User Profile</span><span
+                                class="lang-km">ប្រវត្តិរូបអ្នកប្រើប្រាស់</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Profile</span>
+                                <span class="lang-km">ប្រវត្តិរូប</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="profile-header">
+                                    <div class="profile-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <span class="profile-name">Chhin KimLeng</span>
+                                    <span class="profile-id">ID: JS-001</span>
+                                </div>
+                                <div class="profile-menu">
+                                    <div class="menu-item"><i class="fas fa-id-card"></i><span class="lang-en">Summary
+                                            Card</span><span class="lang-km">កាតសេចក្តីសង្ខេប</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-bookmark"></i><span class="lang-en">Saved
+                                            Jobs</span><span class="lang-km">ការងារដែលបានរក្សាទុក</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-file-alt"></i><span class="lang-en">Resume
+                                            Management</span><span class="lang-km">ការគ្រប់គ្រងប្រវត្តិរូប</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-cog"></i><span
+                                            class="lang-en">Settings</span><span class="lang-km">ការកំណត់</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: UI Flow - Resume Management -->
+        <section class="slide" id="slide-12">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-file-alt"></i>
+                    <span class="lang-en">Job Seeker - Resume Management</span>
+                    <span class="lang-km">អ្នកស្វែងរកការងារ - ការគ្រប់គ្រងប្រវត្តិរូប</span>
+                </h2>
+                <div class="resume-flow">
+                    <div class="resume-state">
+                        <h3><span class="lang-en">No Resume</span><span class="lang-km">គ្មានប្រវត្តិរូប</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-content centered">
+                                <div class="empty-state">
+                                    <i class="fas fa-file-plus"></i>
+                                    <p><span class="lang-en">No resume yet</span><span
+                                            class="lang-km">មិនទាន់មានប្រវត្តិរូប</span></p>
+                                    <button class="btn-primary"><span class="lang-en">+ Create Resume</span><span
+                                            class="lang-km">+ បង្កើតប្រវត្តិរូប</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow-h"><i class="fas fa-arrow-right"></i></div>
+                    <div class="resume-state">
+                        <h3><span class="lang-en">Resume Created</span><span class="lang-km">ប្រវត្តិរូបបានបង្កើត</span>
+                        </h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-content">
+                                <div class="resume-card">
+                                    <div class="resume-header">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span><span class="lang-en">Resume: Junior Flutter Developer</span><span
+                                                class="lang-km">ប្រវត្តិរូប: Junior Flutter Developer</span></span>
+                                    </div>
+                                    <div class="resume-body">
+                                        <p><strong><span class="lang-en">Name:</span><span
+                                                    class="lang-km">ឈ្មោះ:</span></strong> Chhin KimLeng</p>
+                                        <p><strong><span class="lang-en">Email:</span><span
+                                                    class="lang-km">អ៊ីមែល:</span></strong> example@gmail.com</p>
+                                        <p><strong><span class="lang-en">Skills:</span><span
+                                                    class="lang-km">ជំនាញ:</span></strong> Flutter, Dart, Firebase</p>
+                                        <p><strong><span class="lang-en">Education:</span><span
+                                                    class="lang-km">ការអប់រំ:</span></strong> XYZ University</p>
+                                        <p><strong><span class="lang-en">Experience:</span><span
+                                                    class="lang-km">បទពិសោធន៍:</span></strong> <span
+                                                class="lang-en">Flutter Intern (3 months)</span><span
+                                                class="lang-km">សិក្ខាសិលា Flutter (3 ខែ)</span></p>
+                                    </div>
+                                    <button class="btn-edit"><i class="fas fa-edit"></i> <span class="lang-en">Edit
+                                            Resume</span><span class="lang-km">កែសម្រួលប្រវត្តិរូប</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow-h"><i class="fas fa-arrow-right"></i></div>
+                    <div class="resume-state">
+                        <h3><span class="lang-en">Edit Resume</span><span class="lang-km">កែសម្រួលប្រវត្តិរូប</span>
+                        </h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-content">
+                                <div class="edit-form">
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Full Name</span><span
+                                                class="lang-km">ឈ្មោះពេញ</span></label>
+                                        <input type="text" value="Chhin KimLeng" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Email</span><span
+                                                class="lang-km">អ៊ីមែល</span></label>
+                                        <input type="email" value="example@gmail.com" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Skills</span><span
+                                                class="lang-km">ជំនាញ</span></label>
+                                        <input type="text" value="Flutter, Dart, Firebase" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Education</span><span
+                                                class="lang-km">ការអប់រំ</span></label>
+                                        <input type="text" value="XYZ University" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Experience</span><span
+                                                class="lang-km">បទពិសោធន៍</span></label>
+                                        <textarea
+                                            readonly><span class="lang-en">Flutter Intern (3 months)</span><span class="lang-km">សិក្ខាសិលា Flutter (3 ខែ)</span></textarea>
+                                    </div>
+                                    <button class="btn-save"><i class="fas fa-save"></i> <span
+                                            class="lang-en">Save</span><span class="lang-km">រក្សាទុក</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: UI Flow - Settings -->
+        <section class="slide" id="slide-13">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-cog"></i>
+                    <span class="lang-en">Job Seeker - Settings</span>
+                    <span class="lang-km">អ្នកស្វែងរកការងារ - ការកំណត់</span>
+                </h2>
+                <div class="settings-container">
+                    <div class="phone-mockup">
+                        <div class="phone-header">
+                            <span class="lang-en">Settings</span>
+                            <span class="lang-km">ការកំណត់</span>
+                        </div>
+                        <div class="phone-content">
+                            <div class="settings-list">
+                                <div class="settings-item">
+                                    <div class="settings-icon"><i class="fas fa-envelope"></i></div>
+                                    <div class="settings-info">
+                                        <span class="settings-title"><span class="lang-en">Set Email</span><span
+                                                class="lang-km">កំណត់អ៊ីមែល</span></span>
+                                        <span class="settings-desc"><span class="lang-en">Update your email
+                                                address</span><span
+                                                class="lang-km">ធ្វើបច្ចុប្បន្នភាពអាសយដ្ឋានអ៊ីមែលរបស់អ្នក</span></span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-icon"><i class="fas fa-lock"></i></div>
+                                    <div class="settings-info">
+                                        <span class="settings-title"><span class="lang-en">Set Password</span><span
+                                                class="lang-km">កំណត់ពាក្យសម្ងាត់</span></span>
+                                        <span class="settings-desc"><span class="lang-en">Change your
+                                                password</span><span
+                                                class="lang-km">ប្តូរពាក្យសម្ងាត់របស់អ្នក</span></span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-icon"><i class="fas fa-phone"></i></div>
+                                    <div class="settings-info">
+                                        <span class="settings-title"><span class="lang-en">Linked Phone
+                                                Number</span><span
+                                                class="lang-km">លេខទូរស័ព្ទដែលបានតភ្ជាប់</span></span>
+                                        <span class="settings-desc"><span class="lang-en">Manage phone
+                                                verification</span><span
+                                                class="lang-km">គ្រប់គ្រងការផ្ទៀងផ្ទាត់ទូរស័ព្ទ</span></span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-icon"><i class="fas fa-info-circle"></i></div>
+                                    <div class="settings-info">
+                                        <span class="settings-title"><span class="lang-en">About Us</span><span
+                                                class="lang-km">អំពីយើង</span></span>
+                                        <span class="settings-desc"><span class="lang-en">Learn more about the
+                                                app</span><span class="lang-km">ស្វែងយល់បន្ថែមអំពីកម្មវិធី</span></span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="settings-item logout">
+                                    <div class="settings-icon"><i class="fas fa-sign-out-alt"></i></div>
+                                    <div class="settings-info">
+                                        <span class="settings-title"><span class="lang-en">Log Out</span><span
+                                                class="lang-km">ចាកចេញ</span></span>
+                                        <span class="settings-desc"><span class="lang-en">Sign out of your
+                                                account</span><span class="lang-km">ចេញពីគណនីរបស់អ្នក</span></span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>
+                            <span class="lang-en">Settings page is shared between Job Seeker and Employer roles with the
+                                same layout and options.</span>
+                            <span class="lang-km">ទំព័រការកំណត់ត្រូវបានចែករំលែករវាងតួនាទីអ្នកស្វែងរកការងារ
+                                និងនិយោជកដោយមានប្លង់ និងជម្រើសដូចគ្នា។</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: UI Flow - Employer Overview -->
+        <section class="slide" id="slide-14">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-building"></i>
+                    <span class="lang-en">UI Flow - Employer</span>
+                    <span class="lang-km">លំហូរ UI - និយោជក</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="lang-en">Complete Employer Journey</span>
+                    <span class="lang-km">ដំណើរនិយោជកពេញលេញ</span>
+                </p>
+                <div class="flow-diagram employer-flow">
+                    <div class="flow-start">
+                        <div class="flow-node start">
+                            <i class="fas fa-play"></i>
+                            <span class="lang-en">Start</span>
+                            <span class="lang-km">ចាប់ផ្តើម</span>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-node auth-node">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span class="lang-en">Login / Sign Up</span>
+                        <span class="lang-km">ចូល / ចុះឈ្មោះ</span>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-main">
+                        <div class="flow-node main-node employer-node">
+                            <i class="fas fa-home"></i>
+                            <span class="lang-en">Home Page</span>
+                            <span class="lang-km">ទំព័រដើម</span>
+                        </div>
+                        <div class="flow-branches">
+                            <div class="branch-line"></div>
+                            <div class="flow-branch-items">
+                                <div class="flow-node branch-node">
+                                    <i class="fas fa-bell"></i>
+                                    <span class="lang-en">Notifications</span>
+                                    <span class="lang-km">ការជូនដំណឹង</span>
+                                </div>
+                                <div class="flow-node branch-node employer-node">
+                                    <i class="fas fa-building"></i>
+                                    <span class="lang-en">Employer Profile</span>
+                                    <span class="lang-km">ប្រវត្តិរូបនិយោជក</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flow-details">
+                    <div class="flow-detail-card employer-card">
+                        <h4><i class="fas fa-home"></i> <span class="lang-en">Home Page</span><span
+                                class="lang-km">ទំព័រដើម</span></h4>
+                        <ul>
+                            <li class="lang-en">Slide Banner</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">My Job Listings</li>
+                            <li class="lang-km"> </li>
+                        </ul>
+                    </div>
+                    <div class="flow-detail-card employer-card">
+                        <h4><i class="fas fa-bell"></i> <span class="lang-en">Notifications</span><span
+                                class="lang-km">ការជូនដំណឹង</span></h4>
+                        <ul>
+                            <li class="lang-en">New Applications</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">Application Updates</li>
+                            <li class="lang-km"> </li>
+                        </ul>
+                    </div>
+                    <div class="flow-detail-card employer-card">
+                        <h4><i class="fas fa-building"></i> <span class="lang-en">Employer Profile</span><span
+                                class="lang-km">ប្រវត្តិរូបនិយោជក</span></h4>
+                        <ul>
+                            <li class="lang-en">Company Profile</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">Company Info</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">Manage Company Profile</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">Post New Job</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">View Applications</li>
+                            <li class="lang-km"> </li>
+                            <li class="lang-en">Settings</li>
+                            <li class="lang-km"> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: UI Flow - Employer Home & Profile -->
+        <section class="slide" id="slide-15">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-building"></i>
+                    <span class="lang-en">Employer - Home & Profile</span>
+                    <span class="lang-km">និយោជក - ទំព័រដើម និងប្រវត្តិរូប</span>
+                </h2>
+                <div class="dual-mockup">
+                    <div class="mockup-section">
+                        <h3><span class="lang-en">Home Page</span><span class="lang-km">ទំព័រដើម</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Employer Dashboard</span>
+                                <span class="lang-km">តារាងនិយោជក</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="ui-section slider-section">
+                                    <div class="slider-placeholder">
+                                        <i class="fas fa-images"></i>
+                                        <span class="lang-en">Slide Banner</span>
+                                        <span class="lang-km">ប្រកាសស្លាយ</span>
+                                    </div>
+                                </div>
+                                <div class="ui-section">
+                                    <h4><span class="lang-en">My Job Listings</span><span
+                                            class="lang-km">បញ្ជីការងាររបស់ខ្ញុំ</span></h4>
+                                    <div class="job-card-mini">
+                                        <div class="job-icon"><i class="fas fa-briefcase"></i></div>
+                                        <div class="job-info">
+                                            <span class="job-title">Flutter Developer</span>
+                                            <span class="job-company"><span class="lang-en">5 Applicants</span><span
+                                                    class="lang-km">អ្នកដាក់ពាក្យ ៥ នាក់</span></span>
+                                        </div>
+                                        <span class="status-badge active"><span class="lang-en">Active</span><span
+                                                class="lang-km">សកម្ម</span></span>
+                                    </div>
+                                    <div class="job-card-mini">
+                                        <div class="job-icon"><i class="fas fa-briefcase"></i></div>
+                                        <div class="job-info">
+                                            <span class="job-title">UI Designer</span>
+                                            <span class="job-company"><span class="lang-en">3 Applicants</span><span
+                                                    class="lang-km">អ្នកដាក់ពាក្យ ៣ នាក់</span></span>
+                                        </div>
+                                        <span class="status-badge active"><span class="lang-en">Active</span><span
+                                                class="lang-km">សកម្ម</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="phone-nav">
+                                <div class="nav-item active"><i class="fas fa-home"></i><span
+                                        class="lang-en">Home</span><span class="lang-km">ដើម</span></div>
+                                <div class="nav-item"><i class="fas fa-bell"></i><span
+                                        class="lang-en">Alerts</span><span class="lang-km">ជូនដំណឹង</span></div>
+                                <div class="nav-item"><i class="fas fa-building"></i><span
+                                        class="lang-en">Profile</span><span class="lang-km">ប្រវត្តិរូប</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mockup-section">
+                        <h3><span class="lang-en">Employer Profile</span><span class="lang-km">ប្រវត្តិរូបនិយោជក</span>
+                        </h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Company Profile</span>
+                                <span class="lang-km">ប្រវត្តិរូបក្រុមហ៊ុន</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="profile-header company">
+                                    <div class="profile-avatar">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                    <span class="profile-name">ABC Company Ltd.</span>
+                                    <span class="profile-id"><span class="lang-en">IT & Technology</span><span
+                                            class="lang-km">IT និងបច្ចេកវិទ្យា</span></span>
+                                </div>
+                                <div class="profile-menu">
+                                    <div class="menu-item"><i class="fas fa-info-circle"></i><span
+                                            class="lang-en">Company Info</span><span
+                                            class="lang-km">ព័ត៌មានក្រុមហ៊ុន</span><i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="menu-item"><i class="fas fa-edit"></i><span class="lang-en">Manage
+                                            Company Profile</span><span
+                                            class="lang-km">គ្រប់គ្រងប្រវត្តិរូបក្រុមហ៊ុន</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-plus-circle"></i><span class="lang-en">Post
+                                            New Job</span><span class="lang-km">ប្រកាសការងារថ្មី</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-users"></i><span class="lang-en">View
+                                            Applications</span><span class="lang-km">មើលពាក្យ</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="menu-item"><i class="fas fa-cog"></i><span
+                                            class="lang-en">Settings</span><span class="lang-km">ការកំណត់</span><i
+                                            class="fas fa-chevron-right"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: UI Flow - Employer Features -->
+        <section class="slide" id="slide-16">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-tasks"></i>
+                    <span class="lang-en">Employer - Key Features</span>
+                    <span class="lang-km">និយោជក - មុខងារសំខាន់ៗ</span>
+                </h2>
+                <div class="feature-mockups">
+                    <div class="feature-mockup">
+                        <h3><span class="lang-en">Post New Job</span><span class="lang-km">ប្រកាសការងារថ្មី</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Post New Job</span>
+                                <span class="lang-km">ប្រកាសការងារថ្មី</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="edit-form">
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Job Title</span><span
+                                                class="lang-km">ចំណងជើងការងារ</span></label>
+                                        <input type="text" placeholder="e.g., Flutter Developer" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Location</span><span
+                                                class="lang-km">ទីតាំង</span></label>
+                                        <input type="text" placeholder="e.g., Phnom Penh" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Salary Range</span><span
+                                                class="lang-km">ជួរប្រាក់ខែ</span></label>
+                                        <input type="text" placeholder="e.g., $500 - $800" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Description</span><span
+                                                class="lang-km">ការពិពណ៌នា</span></label>
+                                        <textarea placeholder="Job description..." readonly></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><span class="lang-en">Requirements</span><span
+                                                class="lang-km">តម្រូវការ</span></label>
+                                        <textarea placeholder="Job requirements..." readonly></textarea>
+                                    </div>
+                                    <button class="btn-save"><i class="fas fa-paper-plane"></i> <span
+                                            class="lang-en">Post Job</span><span
+                                            class="lang-km">ប្រកាសការងារ</span></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <h3><span class="lang-en">View Applications</span><span class="lang-km">មើលពាក្យ</span></h3>
+                        <div class="phone-mockup small">
+                            <div class="phone-header">
+                                <span class="lang-en">Applications</span>
+                                <span class="lang-km">ពាក្យ</span>
+                            </div>
+                            <div class="phone-content">
+                                <div class="application-list">
+                                    <div class="application-item">
+                                        <div class="app-avatar"><i class="fas fa-user"></i></div>
+                                        <div class="app-info">
+                                            <span class="app-name">Chhin KimLeng</span>
+                                            <span class="app-position">Flutter Developer</span>
+                                            <span class="app-date"><span class="lang-en">Applied: 2 days ago</span><span
+                                                    class="lang-km">បានដាក់ពាក្យ: ២ ថ្ងៃមុន</span></span>
+                                        </div>
+                                        <span class="app-status pending"><span class="lang-en">Pending</span><span
+                                                class="lang-km">រង់ចាំ</span></span>
+                                    </div>
+                                    <div class="application-item">
+                                        <div class="app-avatar"><i class="fas fa-user"></i></div>
+                                        <div class="app-info">
+                                            <span class="app-name">John Doe</span>
+                                            <span class="app-position">Flutter Developer</span>
+                                            <span class="app-date"><span class="lang-en">Applied: 5 days ago</span><span
+                                                    class="lang-km">បានដាក់ពាក្យ: ៥ ថ្ងៃមុន</span></span>
+                                        </div>
+                                        <span class="app-status reviewed"><span class="lang-en">Reviewed</span><span
+                                                class="lang-km">បានពិនិត្យ</span></span>
+                                    </div>
+                                    <div class="application-item">
+                                        <div class="app-avatar"><i class="fas fa-user"></i></div>
+                                        <div class="app-info">
+                                            <span class="app-name">Jane Smith</span>
+                                            <span class="app-position">UI Designer</span>
+                                            <span class="app-date"><span class="lang-en">Applied: 1 week ago</span><span
+                                                    class="lang-km">បានដាក់ពាក្យ: ១ សប្តាហ៍មុន</span></span>
+                                        </div>
+                                        <span class="app-status accepted"><span class="lang-en">Accepted</span><span
+                                                class="lang-km">បានទទួល</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Team & Tasks -->
+        <section class="slide" id="slide-17">
+            <div class="slide-content">
+                <h2 class="slide-title">
+                    <i class="fas fa-users"></i>
+                    <span class="lang-en">Team & Task Assignments</span>
+                    <span class="lang-km">ក្រុម និងការកំណត់ភារកិច្ច</span>
+                </h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Kimleng</h3>
+                        <div class="task-list">
+                            <h4><span class="lang-en">Tasks:</span><span class="lang-km">ភារកិច្ច:</span></h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Login & Sign
+                                        Up</span><span class="lang-km">ចូល និងចុះឈ្មោះ</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Home Page
+                                        (User)</span><span class="lang-km">ទំព័រដើម (អ្នកប្រើប្រាស់)</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Notification</span><span
+                                        class="lang-km">ការជូនដំណឹង</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Sreyroth</h3>
+                        <div class="task-list">
+                            <h4><span class="lang-en">Tasks:</span><span class="lang-km">ភារកិច្ច:</span></h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">User Profile
+                                        Picture</span><span class="lang-km">រូបថតប្រវត្តិរូបអ្នកប្រើប្រាស់</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">User Info (Name,
+                                        ID)</span><span class="lang-km">ព័ត៌មានអ្នកប្រើប្រាស់ (ឈ្មោះ, ID)</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Summary Card</span><span
+                                        class="lang-km">កាតសេចក្តីសង្ខេប</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Saved Jobs</span><span
+                                        class="lang-km">ការងារដែលបានរក្សាទុក</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Resume
+                                        Management</span><span class="lang-km">ការគ្រប់គ្រងប្រវត្តិរូប</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Sokun</h3>
+                        <div class="task-list">
+                            <h4><span class="lang-en">Tasks:</span><span class="lang-km">ភារកិច្ច:</span></h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Settings Page</span><span
+                                        class="lang-km">ទំព័រការកំណត់</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Home Page
+                                        (Employer)</span><span class="lang-km">ទំព័រដើម (និយោជក)</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Sreynich</h3>
+                        <div class="task-list">
+                            <h4><span class="lang-en">Tasks:</span><span class="lang-km">ភារកិច្ច:</span></h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Company
+                                        Profile</span><span class="lang-km">ប្រវត្តិរូបក្រុមហ៊ុន</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Company Info</span><span
+                                        class="lang-km">ព័ត៌មានក្រុមហ៊ុន</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Manage Company
+                                        Profile</span><span class="lang-km">គ្រប់គ្រងប្រវត្តិរូបក្រុមហ៊ុន</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">Post New Job</span><span
+                                        class="lang-km">ប្រកាសការងារថ្មី</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span class="lang-en">View
+                                        Applications</span><span class="lang-km">មើលពាក្យ</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 18: Thank You -->
+        <section class="slide" id="slide-18">
+            <div class="slide-content thank-you-slide">
+                <div class="thank-you-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h1>
+                    <span class="lang-en">Thank You!</span>
+                    <span class="lang-km">អរគុណ!</span>
+                </h1>
+                <p class="thank-you-subtitle">
+                    <span class="lang-en">For your attention</span>
+                    <span class="lang-km">សម្រាប់ការយកចិត្តទុកដាក់របស់អ្នក</span>
+                </p>
+                <div class="project-summary">
+                    <h3>
+                        <span class="lang-en">Job Portal Mobile Application</span>
+                        <span class="lang-km">កម្មវិធីទូរស័ព្ទស្វែងរកការងារ</span>
+                    </h3>
+                    <p>
+                        <span class="lang-en">Connecting Job Seekers and Employers in Cambodia</span>
+                        <span class="lang-km">តភ្ជាប់អ្នកស្វែងរកការងារ និងនិយោជកនៅកម្ពុជា</span>
+                    </p>
+                </div>
+                <div class="qa-section">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>
+                        <span class="lang-en">Questions & Answers</span>
+                        <span class="lang-km">សំណួរ និងចម្លើយ</span>
+                    </h3>
+                    <p>
+                        <span class="lang-en">We're happy to answer any questions you may have</span>
+                        <span class="lang-km">យើងរីករាយក្នុងការឆ្លើយសំណួរណាមួយដែលអ្នកមាន</span>
+                    </p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@jobportal.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.jobportal-cambodia.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Navigation Controls -->
+    <div class="nav-controls">
+        <button class="nav-btn prev-btn" id="prevBtn" title="Previous Slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="slide-indicators" id="slideIndicators"></div>
+        <button class="nav-btn next-btn" id="nextBtn" title="Next Slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter">
+        <span id="currentSlide">1</span> / <span id="totalSlides">19</span>
+    </div>
+
+    <!-- Fullscreen Button -->
+    <button class="fullscreen-btn" id="fullscreenBtn" title="Toggle Fullscreen">
+        <i class="fas fa-expand"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
